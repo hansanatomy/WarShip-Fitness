@@ -1,0 +1,7 @@
+# WARSHIP FITNESS v1
+Static web app; no build step or dependencies.
+1. Extract ZIP. In GitHub create a new repository named warship-fitness (private is fine).
+2. Choose uploading an existing file, upload all extracted files at repository root, commit.
+3. In Vercel choose Add New > Project, import repository, choose Other framework, leave build command and output directory defaults, deploy.
+4. Open the generated HTTPS URL on your phone. iPhone Safari: Share > Add to Home Screen. Android Chrome: menu > Add to Home screen or Install app.
+Data is stored locally per browser/origin. Clearing site data removes it. No accounts or cloud sync. Barcode camera detection requires native BarcodeDetector support, HTTPS and camera permission; manual barcode lookup uses Open Food Facts and requires internet. Manual nutrition entry works offline. Verify nutrition labels. Training plans are basic rule-based suggestions, not individualized coaching; goals are manually updated and do not automatically change the plan. The app contains 29 exercises. Weight is in pounds. No live camera or physical phone testing was performed. JavaScript syntax and simulated DOM logic smoke tests were run.
