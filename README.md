@@ -19,3 +19,5 @@ Local-only release. Adds preferences, suggested progression, session timer, 90-s
 
 ## V11 dynamic fatigue
 Each logged set adds fatigue points based on effort or RIR, reps or hold duration, and primary/secondary involvement. Points decay with a 24-hour half-life. Display is capped at 100; underlying load is not capped. Ready <20, recovering 20-64, fatigued >=65. Generator excludes recovering/fatigued muscles. Soreness and manual overrides remain supported. New logs store timestamps; older logs use calendar-day estimates. Rest-day input does not erase actual recorded training. This is a heuristic, not a validated recovery measurement. Community setup remains unchanged; preserve your existing community-config.js if configured.
+
+V12: expanded exercise library and categories. Existing nine-group recovery model retained. Combined equipment is selected as a single equipment option.
