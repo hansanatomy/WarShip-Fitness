@@ -10,3 +10,6 @@ V3: 233 built-in movements, multi-category library with filters, restored Progre
 
 ## V4
 Serving-first barcode nutrition, live portion scaling, and immediate library filter events. If serving size is unavailable, defaults to 100 g or mL when indicated. No conversion between mass and volume without product-specific information. Existing local storage key retained.
+
+## V5
+History date browser, inline session logging, and removal of custom exercise creation controls. Existing custom exercises remain available.
