@@ -1,4 +1,2 @@
-window.WARSHIP_COMMUNITY = {
-  url: 'https://krlfcqwmslsivznuiacc.supabase.co',
-  key: 'sb_publishable_PPnYvfJ5YEikNUtF0g3WeA_WQqb4rPv'
-};
+// Set these to your Supabase project URL and public publishable/anon key.
+window.WARSHIP_COMMUNITY = { url: '', key: '' };

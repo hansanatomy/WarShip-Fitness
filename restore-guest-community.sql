@@ -1,0 +1,12 @@
+begin;
+drop policy if exists post_idea on public.ideas;
+drop policy if exists post_vote on public.votes;
+drop policy if exists remove_vote on public.votes;
+drop policy if exists post_comment on public.comments;
+create policy post_idea on public.ideas for insert to authenticated with check(auth.uid()=user_id and status='Suggested');
+create policy post_vote on public.votes for insert to authenticated with check(auth.uid()=user_id);
+create policy remove_vote on public.votes for delete to authenticated using(auth.uid()=user_id);
+create policy post_comment on public.comments for insert to authenticated with check(auth.uid()=user_id);
+grant select,insert on public.ideas,public.comments to authenticated;
+grant select,insert,delete on public.votes to authenticated;
+commit;
