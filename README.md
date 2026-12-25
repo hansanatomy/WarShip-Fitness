@@ -7,3 +7,6 @@ Static web app; no build step or dependencies.
 Data is stored locally per browser/origin. Clearing site data removes it. No accounts or cloud sync. Barcode camera detection requires native BarcodeDetector support, HTTPS and camera permission; manual barcode lookup uses Open Food Facts and requires internet. Manual nutrition entry works offline. Verify nutrition labels. Training plans are basic rule-based suggestions, not individualized coaching; goals are manually updated and do not automatically change the plan. The app contains 29 exercises. Weight is in pounds. No live camera or physical phone testing was performed. JavaScript syntax and simulated DOM logic smoke tests were run.
 
 V3: 233 built-in movements, multi-category library with filters, restored Progress, per-exercise last-session and separate max amount/load, global stopwatch with laps. Existing warship-v1 local storage retained. Difficulty labels are heuristic; physical browser testing remains outstanding.
+
+## V4
+Serving-first barcode nutrition, live portion scaling, and immediate library filter events. If serving size is unavailable, defaults to 100 g or mL when indicated. No conversion between mass and volume without product-specific information. Existing local storage key retained.
