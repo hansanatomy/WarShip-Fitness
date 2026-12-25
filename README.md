@@ -16,3 +16,5 @@ History date browser, inline session logging, and removal of custom exercise cre
 
 ## V6
 Local-only release. Adds preferences, suggested progression, session timer, 90-second rest countdown, swaps, schematic recovery map, raw benchmark list, frequently logged foods and weight conversion. Existing weights remain stored in pounds. Accounts, friends, leaderboards and cloud sync are not implemented; require a configured secure backend. Test with `node test.cjs` (mock DOM smoke test, not a real browser).
+
+V8: muscle dashboards, rolling weekly set counts, recovery overrides and next-session muscle priority. Recovered override expires after the calendar day or a new relevant log. Existing local storage key unchanged.
