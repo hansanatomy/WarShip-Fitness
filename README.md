@@ -13,3 +13,6 @@ Serving-first barcode nutrition, live portion scaling, and immediate library fil
 
 ## V5
 History date browser, inline session logging, and removal of custom exercise creation controls. Existing custom exercises remain available.
+
+## V6
+Local-only release. Adds preferences, suggested progression, session timer, 90-second rest countdown, swaps, schematic recovery map, raw benchmark list, frequently logged foods and weight conversion. Existing weights remain stored in pounds. Accounts, friends, leaderboards and cloud sync are not implemented; require a configured secure backend. Test with `node test.cjs` (mock DOM smoke test, not a real browser).
