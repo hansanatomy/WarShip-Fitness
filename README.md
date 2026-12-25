@@ -16,3 +16,6 @@ History date browser, inline session logging, and removal of custom exercise cre
 
 ## V6
 Local-only release. Adds preferences, suggested progression, session timer, 90-second rest countdown, swaps, schematic recovery map, raw benchmark list, frequently logged foods and weight conversion. Existing weights remain stored in pounds. Accounts, friends, leaderboards and cloud sync are not implemented; require a configured secure backend. Test with `node test.cjs` (mock DOM smoke test, not a real browser).
+
+## V11 dynamic fatigue
+Each logged set adds fatigue points based on effort or RIR, reps or hold duration, and primary/secondary involvement. Points decay with a 24-hour half-life. Display is capped at 100; underlying load is not capped. Ready <20, recovering 20-64, fatigued >=65. Generator excludes recovering/fatigued muscles. Soreness and manual overrides remain supported. New logs store timestamps; older logs use calendar-day estimates. Rest-day input does not erase actual recorded training. This is a heuristic, not a validated recovery measurement. Community setup remains unchanged; preserve your existing community-config.js if configured.

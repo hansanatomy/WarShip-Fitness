@@ -1,0 +1,13 @@
+create table public.ideas (id uuid primary key default gen_random_uuid(), user_id uuid not null references auth.users(id), title text not null check(char_length(title) between 1 and 100), body text not null check(char_length(body) between 1 and 1500), category text not null check(category in ('Training','Nutrition','Design','Other')), status text not null default 'Suggested' check(status in ('Suggested','Planned','In Development','Released')), created_at timestamptz not null default now());
+create table public.votes (idea_id uuid references public.ideas(id) on delete cascade, user_id uuid references auth.users(id), primary key(idea_id,user_id));
+create table public.comments (id uuid primary key default gen_random_uuid(), idea_id uuid not null references public.ideas(id) on delete cascade, user_id uuid not null references auth.users(id), body text not null check(char_length(body) between 1 and 500), created_at timestamptz not null default now());
+alter table public.ideas enable row level security;
+alter table public.votes enable row level security;
+alter table public.comments enable row level security;
+create policy read_ideas on public.ideas for select to authenticated using(true);
+create policy read_votes on public.votes for select to authenticated using(true);
+create policy read_comments on public.comments for select to authenticated using(true);
+create policy post_idea on public.ideas for insert to authenticated with check(auth.uid()=user_id and status='Suggested');
+create policy post_vote on public.votes for insert to authenticated with check(auth.uid()=user_id);
+create policy remove_vote on public.votes for delete to authenticated using(auth.uid()=user_id);
+create policy post_comment on public.comments for insert to authenticated with check(auth.uid()=user_id);
